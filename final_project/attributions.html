@@ -22,13 +22,23 @@
   <link rel="stylesheet" href="styles/print.css" media="print">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Accra Street Eats home">
       <span class="brand-mark" aria-hidden="true">ASE</span>
       <span>Accra Street Eats</span>
     </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="sr-only">Toggle menu</span><span aria-hidden="true"></span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Food Guide</a>
+      <a href="where.html">Where to Eat</a>
+    </nav>
+    <!-- attributions is a footer-linked utility page; no primary nav item highlights -->
   </header>
-  <main class="attributions">
+  <main id="main-content" class="attributions">
     <h1>Attributions</h1>
     <p>Accra Street Eats was created by Ayah Kodjo Ayitey for WDD 231.</p>
     <h2>Content</h2>
@@ -53,10 +63,24 @@
     <p><a href="index.html">Return to Accra Street Eats</a></p>
   </main>
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Ayah Kodjo Ayitey</p>
+    <div>
+      <p><strong>Accra Street Eats</strong></p>
+      <p>&copy; <span id="year"></span> Ayah Kodjo Ayitey</p>
+    </div>
+    <nav aria-label="Footer navigation">
+      <a href="attributions.html" aria-current="page">Attributions</a>
+      <a href="https://www.youtube.com/watch?v=YfUZD36PjI4" rel="noopener" onclick="openVideo(event)">Project Video</a>
+    </nav>
   </footer>
+  <script>
+    function openVideo(e) {
+      e.preventDefault();
+      window.open('https://www.youtube.com/watch?v=YfUZD36PjI4', '_blank', 'width=' + screen.width + ',height=' + screen.height + ',top=0,left=0,toolbar=0,menubar=0,scrollbars=0');
+    }
+  </script>
   <script type="module">
-    import { setCopyright } from './scripts/modules/common.js';
+    import { initNavigation, setCopyright } from './scripts/modules/common.js';
+    initNavigation();
     setCopyright();
   </script>
 </body>

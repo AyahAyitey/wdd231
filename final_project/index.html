@@ -77,8 +77,14 @@
     </div>
     <nav aria-label="Footer navigation">
       <a href="attributions.html">Attributions</a>
-      <a href="https://www.youtube.com/" target="_blank" rel="noopener">Project Video</a>
+      <a href="https://www.youtube.com/watch?v=YfUZD36PjI4" rel="noopener" onclick="openVideo(event)">Project Video</a>
     </nav>
   </footer>
+  <script>
+    function openVideo(e) {
+      e.preventDefault();
+      window.open('https://www.youtube.com/watch?v=YfUZD36PjI4', '_blank', 'width=' + screen.width + ',height=' + screen.height + ',top=0,left=0,toolbar=0,menubar=0,scrollbars=0');
+    }
+  </script>
 </body>
 </html>

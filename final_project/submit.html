@@ -24,12 +24,13 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header submit-header">
+  <header class="site-header">
     <a class="brand" href="index.html" aria-label="Accra Street Eats home"><span class="brand-mark" aria-hidden="true">ASE</span><span>Accra Street Eats</span></a>
-    <nav class="submit-nav" aria-label="Primary navigation">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Toggle menu</span><span aria-hidden="true"></span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
       <a href="index.html">Home</a>
       <a href="guide.html">Food Guide</a>
-      <a href="where.html">Where to Eat</a>
+      <a class="active" href="where.html" aria-current="page">Where to Eat</a>
     </nav>
   </header>
   <main id="main-content" class="submit-main">
@@ -43,7 +44,13 @@
   </main>
   <footer class="site-footer">
     <div><p><strong>Accra Street Eats</strong></p><p>&copy; <span id="year"></span> Ayah Kodjo Ayitey</p></div>
-    <nav aria-label="Footer navigation"><a href="attributions.html">Attributions</a><a href="https://www.youtube.com/" target="_blank" rel="noopener">Project Video</a></nav>
+    <nav aria-label="Footer navigation"><a href="attributions.html">Attributions</a><a href="https://www.youtube.com/watch?v=YfUZD36PjI4" rel="noopener" onclick="openVideo(event)">Project Video</a></nav>
   </footer>
+  <script>
+    function openVideo(e) {
+      e.preventDefault();
+      window.open('https://www.youtube.com/watch?v=YfUZD36PjI4', '_blank', 'width=' + screen.width + ',height=' + screen.height + ',top=0,left=0,toolbar=0,menubar=0,scrollbars=0');
+    }
+  </script>
 </body>
 </html>

@@ -32,7 +32,7 @@
     </nav>
   </header>
   <main id="main-content">
-    <header class="page-header where-header">
+    <header class="page-header">
       <p class="eyebrow">Eat with confidence</p>
       <h1>Where to Eat</h1>
       <p>Start in busy, well-known neighborhoods and use these practical tips to choose a clean vendor.</p>
@@ -116,7 +116,13 @@
   </main>
   <footer class="site-footer">
     <div><p><strong>Accra Street Eats</strong></p><p>&copy; <span id="year"></span> Ayah Kodjo Ayitey</p></div>
-    <nav aria-label="Footer navigation"><a href="attributions.html">Attributions</a><a href="https://www.youtube.com/" target="_blank" rel="noopener">Project Video</a></nav>
+    <nav aria-label="Footer navigation"><a href="attributions.html">Attributions</a><a href="https://www.youtube.com/watch?v=YfUZD36PjI4" rel="noopener" onclick="openVideo(event)">Project Video</a></nav>
   </footer>
+  <script>
+    function openVideo(e) {
+      e.preventDefault();
+      window.open('https://www.youtube.com/watch?v=YfUZD36PjI4', '_blank', 'width=' + screen.width + ',height=' + screen.height + ',top=0,left=0,toolbar=0,menubar=0,scrollbars=0');
+    }
+  </script>
 </body>
 </html>
