@@ -19,13 +19,7 @@ h1,h2,h3 { line-height:1.15; margin-top:0; }
 .primary-nav.open { display:flex; flex-direction:column; }
 .primary-nav a { color:var(--cream); text-decoration:none; padding:.75rem 1rem; border-radius:.35rem; font-weight:600; }
 .primary-nav a:hover,.primary-nav a:focus,.primary-nav a.active { background:var(--green); color:var(--cream); }
-.submit-nav { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:.25rem; }
-.submit-nav a { color:var(--cream); text-decoration:none; font-weight:600; padding:.5rem; }
-.submit-nav a:hover,.submit-nav a:focus { color:var(--gold); }
-.submit-header { flex-wrap:wrap; }
-@media (max-width:767px) {
-  .submit-header .submit-nav { width:100%; justify-content:flex-start; padding-top:.25rem; }
-}
+
 .menu-toggle { width:44px; height:44px; border:0; background:transparent; display:grid; place-content:center; cursor:pointer; }
 .menu-toggle::before,.menu-toggle::after,.menu-toggle span[aria-hidden] { content:""; width:26px; height:3px; background:var(--cream); display:block; margin:3px 0; transition:.2s; }
 .menu-toggle[aria-expanded="true"]::before { transform:translateY(6px) rotate(45deg); }
@@ -75,7 +69,7 @@ select,input,textarea { font:inherit; }
 .filter-button[aria-pressed="true"] { background:var(--green); color:var(--cream); }
 .result-count { width:min(1120px,calc(100% - 2rem)); margin:0 auto 1rem; font-weight:600; }
 .guide-grid { width:min(1120px,calc(100% - 2rem)); margin:0 auto 4rem; }
-dialog { width:min(680px,calc(100% - 2rem)); max-height:85vh; border:0; padding:0; background:var(--cream); color:var(--brown); box-shadow:0 20px 60px rgba(0,0,0,.35); }
+dialog { position:relative; width:min(680px,calc(100% - 2rem)); max-height:85vh; border:0; padding:0; background:var(--cream); color:var(--brown); box-shadow:0 20px 60px rgba(0,0,0,.35); overflow-y:auto; }
 dialog::backdrop { background:rgba(43,27,18,.72); }
 .dialog-close { position:absolute; right:.75rem; top:.75rem; z-index:2; width:44px; height:44px; border:0; border-radius:50%; background:var(--cream); color:var(--brown); font-size:1.8rem; cursor:pointer; }
 #dialog-content img { width:100%; max-height:320px; object-fit:cover; }
