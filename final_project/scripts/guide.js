@@ -1,7 +1,8 @@
-import { initNavigation, setCopyright } from './modules/common.js';
+import { initNavigation, setCopyright, initVideoLink } from './modules/common.js';
 
 initNavigation();
 setCopyright();
+initVideoLink();
 
 const grid = document.querySelector('#dish-grid');
 const filter = document.querySelector('#category-filter');

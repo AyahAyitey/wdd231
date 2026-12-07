@@ -1,7 +1,8 @@
-import { initNavigation, setCopyright } from './modules/common.js';
+import { initNavigation, setCopyright, initVideoLink } from './modules/common.js';
 
 initNavigation();
 setCopyright();
+initVideoLink();
 const params = new URLSearchParams(window.location.search);
 const labels = {
   name: 'Your name',

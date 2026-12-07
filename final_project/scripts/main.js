@@ -1,7 +1,8 @@
-import { initNavigation, setCopyright } from './modules/common.js';
+import { initNavigation, setCopyright, initVideoLink } from './modules/common.js';
 
 initNavigation();
 setCopyright();
+initVideoLink();
 
 async function loadFeatured() {
   const container = document.querySelector('#featured-dishes');
